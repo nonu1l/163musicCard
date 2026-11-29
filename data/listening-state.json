@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-28T23:29:30.778Z",
+  "generatedAt": "2026-11-29T06:41:13.301Z",
   "latestSongId": 499188,
-  "weekPlayMinutes": 1718,
-  "stateSignature": "499188:1718",
+  "weekPlayMinutes": 1658,
+  "stateSignature": "499188:1658",
   "previousSignature": "499188:1718",
-  "stableBuildCount": 2,
+  "stableBuildCount": 1,
   "isRecentlyPlaying": true,
   "latestSong": {
     "id": 499188,
