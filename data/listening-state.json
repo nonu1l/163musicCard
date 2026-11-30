@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-29T23:51:26.473Z",
-  "latestSongId": 536128649,
-  "weekPlayMinutes": 175,
-  "stateSignature": "536128649:175",
+  "generatedAt": "2026-11-30T07:22:47.151Z",
+  "latestSongId": 3435086916,
+  "weekPlayMinutes": 249,
+  "stateSignature": "3435086916:249",
   "previousSignature": "536128649:175",
-  "stableBuildCount": 2,
+  "stableBuildCount": 1,
   "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 536128649,
-    "name": "House Of Cards",
-    "artists": "KSHMR / Sidnie Tipton",
-    "album": "House Of Cards"
+    "id": 3435086916,
+    "name": "Walk On in Silence（默默前行）",
+    "artists": "R3T3@FL",
+    "album": "Walk On in Silence（默默前行）"
   }
 }
