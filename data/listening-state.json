@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-01T10:30:34.724Z",
-  "latestSongId": 3435086916,
-  "weekPlayMinutes": 249,
-  "stateSignature": "3435086916:249",
+  "generatedAt": "2026-12-02T10:30:03.147Z",
+  "latestSongId": 2066724668,
+  "weekPlayMinutes": 250,
+  "stateSignature": "2066724668:250",
   "previousSignature": "3435086916:249",
-  "stableBuildCount": 3,
-  "isRecentlyPlaying": false,
+  "stableBuildCount": 1,
+  "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 3435086916,
-    "name": "Walk On in Silence（默默前行）",
-    "artists": "R3T3@FL",
-    "album": "Walk On in Silence（默默前行）"
+    "id": 2066724668,
+    "name": "抽",
+    "artists": "MC 张天赋",
+    "album": "抽"
   }
 }
