@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-03T14:48:49.450Z",
-  "latestSongId": 2066724668,
-  "weekPlayMinutes": 252,
-  "stateSignature": "2066724668:252",
-  "previousSignature": "2066724668:250",
+  "generatedAt": "2026-12-04T08:54:24.882Z",
+  "latestSongId": 3343911229,
+  "weekPlayMinutes": 323,
+  "stateSignature": "3343911229:323",
+  "previousSignature": "2066724668:252",
   "stableBuildCount": 1,
   "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 2066724668,
-    "name": "抽",
-    "artists": "MC 张天赋",
-    "album": "抽"
+    "id": 3343911229,
+    "name": "You And Me",
+    "artists": "Jamvana / ZEKEN",
+    "album": "You And Me"
   }
 }
