@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-05T02:20:49.362Z",
-  "latestSongId": 3343911229,
-  "weekPlayMinutes": 323,
-  "stateSignature": "3343911229:323",
+  "generatedAt": "2026-12-05T13:07:16.116Z",
+  "latestSongId": 2600747418,
+  "weekPlayMinutes": 358,
+  "stateSignature": "2600747418:358",
   "previousSignature": "3343911229:323",
-  "stableBuildCount": 3,
-  "isRecentlyPlaying": false,
+  "stableBuildCount": 1,
+  "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 3343911229,
-    "name": "You And Me",
-    "artists": "Jamvana / ZEKEN",
-    "album": "You And Me"
+    "id": 2600747418,
+    "name": "说谎 (live)",
+    "artists": "张远",
+    "album": "歌手2024 第7期"
   }
 }
