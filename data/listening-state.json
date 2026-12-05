@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-05T13:07:16.116Z",
-  "latestSongId": 2600747418,
-  "weekPlayMinutes": 358,
-  "stateSignature": "2600747418:358",
-  "previousSignature": "3343911229:323",
+  "generatedAt": "2026-12-05T21:48:39.187Z",
+  "latestSongId": 108269,
+  "weekPlayMinutes": 531,
+  "stateSignature": "108269:531",
+  "previousSignature": "2600747418:358",
   "stableBuildCount": 1,
   "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 2600747418,
-    "name": "说谎 (live)",
-    "artists": "张远",
-    "album": "歌手2024 第7期"
+    "id": 108269,
+    "name": "记得",
+    "artists": "林俊杰",
+    "album": "她说 概念自选辑"
   }
 }
