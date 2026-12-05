@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T18:51:02.367Z",
+  "generatedAt": "2026-12-05T02:20:49.362Z",
   "latestSongId": 3343911229,
   "weekPlayMinutes": 323,
   "stateSignature": "3343911229:323",
   "previousSignature": "3343911229:323",
-  "stableBuildCount": 2,
-  "isRecentlyPlaying": true,
+  "stableBuildCount": 3,
+  "isRecentlyPlaying": false,
   "latestSong": {
     "id": 3343911229,
     "name": "You And Me",
