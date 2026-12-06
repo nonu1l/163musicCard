@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-06T13:04:32.259Z",
-  "latestSongId": 2108827013,
-  "weekPlayMinutes": 108,
-  "stateSignature": "2108827013:108",
-  "previousSignature": "108269:531",
+  "generatedAt": "2026-12-06T21:41:13.956Z",
+  "latestSongId": 1349892107,
+  "weekPlayMinutes": 115,
+  "stateSignature": "1349892107:115",
+  "previousSignature": "2108827013:108",
   "stableBuildCount": 1,
   "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 2108827013,
-    "name": "无名的人 (live)",
-    "artists": "孙楠 / 陈楚生",
-    "album": "声生不息·家年华 第3期"
+    "id": 1349892107,
+    "name": "impulse",
+    "artists": "AliA",
+    "album": "AliVe"
   }
 }
