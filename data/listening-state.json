@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-06T03:05:18.518Z",
-  "latestSongId": 108269,
-  "weekPlayMinutes": 531,
-  "stateSignature": "108269:531",
+  "generatedAt": "2026-12-06T13:04:32.259Z",
+  "latestSongId": 2108827013,
+  "weekPlayMinutes": 108,
+  "stateSignature": "2108827013:108",
   "previousSignature": "108269:531",
-  "stableBuildCount": 2,
+  "stableBuildCount": 1,
   "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 108269,
-    "name": "记得",
-    "artists": "林俊杰",
-    "album": "她说 概念自选辑"
+    "id": 2108827013,
+    "name": "无名的人 (live)",
+    "artists": "孙楠 / 陈楚生",
+    "album": "声生不息·家年华 第3期"
   }
 }
