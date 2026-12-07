@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-07T03:09:27.369Z",
-  "latestSongId": 1349892107,
-  "weekPlayMinutes": 115,
-  "stateSignature": "1349892107:115",
+  "generatedAt": "2026-12-07T14:55:03.825Z",
+  "latestSongId": 299936,
+  "weekPlayMinutes": 198,
+  "stateSignature": "299936:198",
   "previousSignature": "1349892107:115",
-  "stableBuildCount": 2,
+  "stableBuildCount": 1,
   "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 1349892107,
-    "name": "impulse",
-    "artists": "AliA",
-    "album": "AliVe"
+    "id": 299936,
+    "name": "红豆",
+    "artists": "王菲",
+    "album": "唱游"
   }
 }
