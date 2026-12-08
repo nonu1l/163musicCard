@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-08T04:52:52.487Z",
-  "latestSongId": 299936,
-  "weekPlayMinutes": 202,
-  "stateSignature": "299936:202",
-  "previousSignature": "299936:198",
+  "generatedAt": "2026-12-08T17:56:31.727Z",
+  "latestSongId": 32069952,
+  "weekPlayMinutes": 211,
+  "stateSignature": "32069952:211",
+  "previousSignature": "299936:202",
   "stableBuildCount": 1,
   "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 299936,
-    "name": "红豆",
-    "artists": "王菲",
-    "album": "唱游"
+    "id": 32069952,
+    "name": "Entorevolution",
+    "artists": "Bernis",
+    "album": "NEGA FRAGMENTS"
   }
 }
