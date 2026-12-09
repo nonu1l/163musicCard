@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-08T17:56:31.727Z",
-  "latestSongId": 32069952,
-  "weekPlayMinutes": 211,
-  "stateSignature": "32069952:211",
-  "previousSignature": "299936:202",
+  "generatedAt": "2026-12-09T03:33:27.905Z",
+  "latestSongId": 1925802579,
+  "weekPlayMinutes": 544,
+  "stateSignature": "1925802579:544",
+  "previousSignature": "32069952:211",
   "stableBuildCount": 1,
   "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 32069952,
-    "name": "Entorevolution",
-    "artists": "Bernis",
-    "album": "NEGA FRAGMENTS"
+    "id": 1925802579,
+    "name": "Echo of Starsong - Triodust",
+    "artists": "Kokoro-Igusa",
+    "album": "《OPUS：龙脉常歌》OST"
   }
 }
