@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-09T03:33:27.905Z",
-  "latestSongId": 1925802579,
-  "weekPlayMinutes": 544,
-  "stateSignature": "1925802579:544",
-  "previousSignature": "32069952:211",
+  "generatedAt": "2026-12-09T17:44:47.878Z",
+  "latestSongId": 2133949670,
+  "weekPlayMinutes": 677,
+  "stateSignature": "2133949670:677",
+  "previousSignature": "1925802579:544",
   "stableBuildCount": 1,
   "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 1925802579,
-    "name": "Echo of Starsong - Triodust",
-    "artists": "Kokoro-Igusa",
-    "album": "《OPUS：龙脉常歌》OST"
+    "id": 2133949670,
+    "name": "隔墙有耳",
+    "artists": "MC 张天赋",
+    "album": "TREBLE"
   }
 }
