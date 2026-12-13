@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-13T01:54:00.237Z",
-  "latestSongId": 1846489646,
-  "weekPlayMinutes": 598,
-  "stateSignature": "1846489646:598",
+  "generatedAt": "2026-12-13T15:45:13.636Z",
+  "latestSongId": 2098396654,
+  "weekPlayMinutes": 9,
+  "stateSignature": "2098396654:9",
   "previousSignature": "1846489646:598",
-  "stableBuildCount": 2,
+  "stableBuildCount": 1,
   "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 1846489646,
-    "name": "嘉宾",
-    "artists": "路飞文",
-    "album": "嘉宾"
+    "id": 2098396654,
+    "name": "天后 (Live)",
+    "artists": "陈势安",
+    "album": "时光音乐会老友记 第10期"
   }
 }
