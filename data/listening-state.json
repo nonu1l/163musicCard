@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-13T15:45:13.636Z",
-  "latestSongId": 2098396654,
-  "weekPlayMinutes": 9,
-  "stateSignature": "2098396654:9",
-  "previousSignature": "1846489646:598",
+  "generatedAt": "2026-12-14T06:13:18.350Z",
+  "latestSongId": 2709756728,
+  "weekPlayMinutes": 70,
+  "stateSignature": "2709756728:70",
+  "previousSignature": "2098396654:9",
   "stableBuildCount": 1,
   "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 2098396654,
-    "name": "天后 (Live)",
-    "artists": "陈势安",
-    "album": "时光音乐会老友记 第10期"
+    "id": 2709756728,
+    "name": "看着我的眼睛说 (Live版)",
+    "artists": "张远 / 姚晓棠",
+    "album": "天赐的声音第六季 第7期"
   }
 }
