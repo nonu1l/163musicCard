@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T18:53:08.256Z",
+  "generatedAt": "2026-12-17T23:27:47.504Z",
   "latestSongId": 335877,
   "weekPlayMinutes": 222,
   "stateSignature": "335877:222",
   "previousSignature": "335877:222",
-  "stableBuildCount": 2,
-  "isRecentlyPlaying": true,
+  "stableBuildCount": 3,
+  "isRecentlyPlaying": false,
   "latestSong": {
     "id": 335877,
     "name": "强者的诞生 (OT: Everywhere)",
