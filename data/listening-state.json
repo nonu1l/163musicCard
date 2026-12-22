@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-22T06:08:03.870Z",
-  "latestSongId": 22668842,
-  "weekPlayMinutes": 113,
-  "stateSignature": "22668842:113",
-  "previousSignature": "1782372:39",
+  "generatedAt": "2026-12-22T15:41:06.341Z",
+  "latestSongId": 1985705551,
+  "weekPlayMinutes": 232,
+  "stateSignature": "1985705551:232",
+  "previousSignature": "22668842:113",
   "stableBuildCount": 1,
   "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 22668842,
-    "name": "Karasu (Live TOUR in YOKOHAMA ARENA)",
-    "artists": "ONE OK ROCK",
-    "album": "Zankyou Reference Tour"
+    "id": 1985705551,
+    "name": "仗着",
+    "artists": "陈壹千",
+    "album": "仗着"
   }
 }
