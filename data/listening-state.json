@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-21T22:53:39.131Z",
-  "latestSongId": 1782372,
-  "weekPlayMinutes": 39,
-  "stateSignature": "1782372:39",
-  "previousSignature": "335877:2",
+  "generatedAt": "2026-12-22T06:08:03.870Z",
+  "latestSongId": 22668842,
+  "weekPlayMinutes": 113,
+  "stateSignature": "22668842:113",
+  "previousSignature": "1782372:39",
   "stableBuildCount": 1,
   "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 1782372,
-    "name": "Saints Row The Third",
-    "artists": "Malcolm Kirby Jr.",
-    "album": "Saints Row: The Third (The Soundtrack)"
+    "id": 22668842,
+    "name": "Karasu (Live TOUR in YOKOHAMA ARENA)",
+    "artists": "ONE OK ROCK",
+    "album": "Zankyou Reference Tour"
   }
 }
