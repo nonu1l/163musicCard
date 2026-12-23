@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-23T11:17:02.215Z",
-  "latestSongId": 1985705551,
-  "weekPlayMinutes": 233,
-  "stateSignature": "1985705551:233",
-  "previousSignature": "1985705551:232",
+  "generatedAt": "2026-12-23T18:51:16.022Z",
+  "latestSongId": 26131697,
+  "weekPlayMinutes": 254,
+  "stateSignature": "26131697:254",
+  "previousSignature": "1985705551:233",
   "stableBuildCount": 1,
   "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 1985705551,
-    "name": "仗着",
-    "artists": "陈壹千",
-    "album": "仗着"
+    "id": 26131697,
+    "name": "散花",
+    "artists": "水月陵",
+    "album": "Rewrite Original SoundTrack"
   }
 }
