@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T17:06:49.002Z",
-  "latestSongId": 2061448,
+  "generatedAt": "2026-12-24T22:37:32.473Z",
+  "latestSongId": 34078351,
   "weekPlayMinutes": 251,
-  "stateSignature": "2061448:251",
+  "stateSignature": "34078351:251",
   "previousSignature": "2061448:251",
-  "stableBuildCount": 2,
+  "stableBuildCount": 1,
   "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 2061448,
-    "name": "Home-Made",
-    "artists": "Thomas Greenberg",
-    "album": "Age Of Innocence"
+    "id": 34078351,
+    "name": "happiness_of_marionette",
+    "artists": "V.A.",
+    "album": "「うみねこのなく頃に」Episode.3 オリジナルサウンドトラック"
   }
 }
