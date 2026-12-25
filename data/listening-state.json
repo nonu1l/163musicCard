@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T22:37:32.473Z",
-  "latestSongId": 34078351,
-  "weekPlayMinutes": 251,
-  "stateSignature": "34078351:251",
-  "previousSignature": "2061448:251",
+  "generatedAt": "2026-12-25T05:21:25.660Z",
+  "latestSongId": 85571,
+  "weekPlayMinutes": 252,
+  "stateSignature": "85571:252",
+  "previousSignature": "34078351:251",
   "stableBuildCount": 1,
   "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 34078351,
-    "name": "happiness_of_marionette",
-    "artists": "V.A.",
-    "album": "「うみねこのなく頃に」Episode.3 オリジナルサウンドトラック"
+    "id": 85571,
+    "name": "我们俩",
+    "artists": "郭顶",
+    "album": "微微"
   }
 }
