@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-25T05:21:25.660Z",
-  "latestSongId": 85571,
-  "weekPlayMinutes": 252,
-  "stateSignature": "85571:252",
-  "previousSignature": "34078351:251",
+  "generatedAt": "2026-12-25T13:23:51.646Z",
+  "latestSongId": 188328,
+  "weekPlayMinutes": 303,
+  "stateSignature": "188328:303",
+  "previousSignature": "85571:252",
   "stableBuildCount": 1,
   "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 85571,
-    "name": "我们俩",
-    "artists": "郭顶",
-    "album": "微微"
+    "id": 188328,
+    "name": "等了又等(Live)",
+    "artists": "张敬轩",
+    "album": "港乐&张敬轩 交响音乐会"
   }
 }
