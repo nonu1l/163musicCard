@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-25T23:48:00.958Z",
+  "generatedAt": "2026-12-26T05:18:06.130Z",
   "latestSongId": 2066724668,
   "weekPlayMinutes": 311,
   "stateSignature": "2066724668:311",
   "previousSignature": "2066724668:311",
-  "stableBuildCount": 2,
-  "isRecentlyPlaying": true,
+  "stableBuildCount": 3,
+  "isRecentlyPlaying": false,
   "latestSong": {
     "id": 2066724668,
     "name": "抽",
