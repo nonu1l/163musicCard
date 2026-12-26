@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-26T05:18:06.130Z",
-  "latestSongId": 2066724668,
-  "weekPlayMinutes": 311,
-  "stateSignature": "2066724668:311",
+  "generatedAt": "2026-12-26T12:42:32.346Z",
+  "latestSongId": 65288,
+  "weekPlayMinutes": 392,
+  "stateSignature": "65288:392",
   "previousSignature": "2066724668:311",
-  "stableBuildCount": 3,
-  "isRecentlyPlaying": false,
+  "stableBuildCount": 1,
+  "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 2066724668,
-    "name": "抽",
-    "artists": "MC 张天赋",
-    "album": "抽"
+    "id": 65288,
+    "name": "落花流水 (2007 Live)",
+    "artists": "陈奕迅",
+    "album": "Eason Moving On Stage 1 (Live)"
   }
 }
