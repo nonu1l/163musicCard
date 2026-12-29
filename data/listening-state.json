@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-29T00:35:21.963Z",
-  "latestSongId": 67155,
-  "weekPlayMinutes": 170,
-  "stateSignature": "67155:170",
+  "generatedAt": "2026-12-29T09:17:36.370Z",
+  "latestSongId": 2661137231,
+  "weekPlayMinutes": 288,
+  "stateSignature": "2661137231:288",
   "previousSignature": "67155:170",
-  "stableBuildCount": 2,
+  "stableBuildCount": 1,
   "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 67155,
-    "name": "十分十二寸 (Live)",
-    "artists": "陈奕迅 / 林子祥",
-    "album": "拉阔压轴"
+    "id": 2661137231,
+    "name": "说谎者",
+    "artists": "MC 张天赋",
+    "album": "说谎者"
   }
 }
