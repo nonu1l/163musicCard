@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-30T13:54:54.603Z",
-  "latestSongId": 2661137231,
-  "weekPlayMinutes": 288,
-  "stateSignature": "2661137231:288",
+  "generatedAt": "2026-12-30T20:37:13.455Z",
+  "latestSongId": 169185,
+  "weekPlayMinutes": 290,
+  "stateSignature": "169185:290",
   "previousSignature": "2661137231:288",
-  "stableBuildCount": 5,
-  "isRecentlyPlaying": false,
+  "stableBuildCount": 1,
+  "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 2661137231,
-    "name": "说谎者",
-    "artists": "MC 张天赋",
-    "album": "说谎者"
+    "id": 169185,
+    "name": "认真的雪",
+    "artists": "薛之谦",
+    "album": "未完成的歌"
   }
 }
