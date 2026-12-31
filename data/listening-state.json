@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T02:20:00.605Z",
+  "generatedAt": "2026-12-31T12:01:08.146Z",
   "latestSongId": 169185,
   "weekPlayMinutes": 290,
   "stateSignature": "169185:290",
   "previousSignature": "169185:290",
-  "stableBuildCount": 2,
-  "isRecentlyPlaying": true,
+  "stableBuildCount": 3,
+  "isRecentlyPlaying": false,
   "latestSong": {
     "id": 169185,
     "name": "认真的雪",
