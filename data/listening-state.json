@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2027-01-01T02:32:11.068Z",
-  "latestSongId": 169185,
-  "weekPlayMinutes": 290,
-  "stateSignature": "169185:290",
+  "generatedAt": "2027-01-01T12:23:16.025Z",
+  "latestSongId": 64574,
+  "weekPlayMinutes": 390,
+  "stateSignature": "64574:390",
   "previousSignature": "169185:290",
-  "stableBuildCount": 5,
-  "isRecentlyPlaying": false,
+  "stableBuildCount": 1,
+  "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 169185,
-    "name": "认真的雪",
-    "artists": "薛之谦",
-    "album": "未完成的歌"
+    "id": 64574,
+    "name": "我什么都没有(Live)",
+    "artists": "陈奕迅",
+    "album": "DUO 陈奕迅2010演唱会"
   }
 }
