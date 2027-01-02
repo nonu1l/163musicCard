@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2027-01-02T02:30:38.147Z",
-  "latestSongId": 3467415018,
-  "weekPlayMinutes": 483,
-  "stateSignature": "3467415018:483",
-  "previousSignature": "2661137231:397",
+  "generatedAt": "2027-01-02T11:13:20.276Z",
+  "latestSongId": 85571,
+  "weekPlayMinutes": 635,
+  "stateSignature": "85571:635",
+  "previousSignature": "3467415018:483",
   "stableBuildCount": 1,
   "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 3467415018,
-    "name": "losingmyself（在爱里弄丢自己）",
-    "artists": "Herme4 / Zy / WhyAce",
-    "album": "losingmyself（在爱里弄丢自己）"
+    "id": 85571,
+    "name": "我们俩",
+    "artists": "郭顶",
+    "album": "微微"
   }
 }
