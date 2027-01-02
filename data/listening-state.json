@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2027-01-01T21:12:32.717Z",
-  "latestSongId": 2661137231,
-  "weekPlayMinutes": 397,
-  "stateSignature": "2661137231:397",
-  "previousSignature": "64574:390",
+  "generatedAt": "2027-01-02T02:30:38.147Z",
+  "latestSongId": 3467415018,
+  "weekPlayMinutes": 483,
+  "stateSignature": "3467415018:483",
+  "previousSignature": "2661137231:397",
   "stableBuildCount": 1,
   "isRecentlyPlaying": true,
   "latestSong": {
-    "id": 2661137231,
-    "name": "说谎者",
-    "artists": "MC 张天赋",
-    "album": "说谎者"
+    "id": 3467415018,
+    "name": "losingmyself（在爱里弄丢自己）",
+    "artists": "Herme4 / Zy / WhyAce",
+    "album": "losingmyself（在爱里弄丢自己）"
   }
 }
